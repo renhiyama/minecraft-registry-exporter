@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Fabric Loom cache
+.loom/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Fabric Loom generated sources
+src/main/generated/
+
+# Run directories created by Loom
+run/
+
+# Remapped jars
+remapped_*.jar
