@@ -87,13 +87,3 @@ Fabric Loader and Fabric API.
   ]
 }
 ```
-
----
-
-## Companion Rust bot
-
-See [`../client/`](../client/) for the Azalea-based Rust bot that reads this file and registers
-all mod block states so the bot can join your modded server.
-```
-
-Now let me write the client README as well:
